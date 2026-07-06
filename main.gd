@@ -4,6 +4,20 @@ extends Control
 @export var canvas: CanvasItem
 
 
+"""
+TODO:
+- copy image to clipboard
+- window scaling
+- disable "Godot Game Engine" loader
+- add to my main website
+
+- make sliders draggable
+- download image
+- place user's own dots
+
+"""
+
+
 func _ready() -> void:
 	#var a := Color("ed44bcff")
 	#print("a = ", a)
@@ -11,7 +25,8 @@ func _ready() -> void:
 	#print("a (ok) = ", a_ok)
 	#var a_back = OkColor.oklab_to_srgb(a_ok)
 	#print("a (to ok and to srgb) = ", a_back)
-	pass
+	
+	$VersionText.text = " v" + ProjectSettings.get_setting("application/config/version")
 	
 	_on_slider_margin_value_changed()
 

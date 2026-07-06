@@ -20,6 +20,10 @@ variation_opentype = {
 font = SubResource("FontVariation_h2yge")
 font_size = 24
 
+[sub_resource type="LabelSettings" id="LabelSettings_lquwl"]
+font_size = 14
+font_color = Color(0.3534, 0.36093667, 0.38, 1)
+
 [sub_resource type="LabelSettings" id="LabelSettings_h2yge"]
 font_size = 20
 font_color = Color(0.22745098, 0.7294118, 1, 1)
@@ -67,11 +71,21 @@ texture = ExtResource("3_h2yge")
 layout_mode = 0
 offset_left = 64.0
 offset_top = 17.0
-offset_right = 152.0
+offset_right = 120.0
 offset_bottom = 47.0
 text = "grad"
 label_settings = SubResource("LabelSettings_1bvp3")
 vertical_alignment = 1
+
+[node name="VersionText" type="Label" parent="." unique_id=362052588]
+layout_mode = 0
+offset_left = 122.0
+offset_top = 16.0
+offset_right = 205.0
+offset_bottom = 45.0
+text = "v0.0.0"
+label_settings = SubResource("LabelSettings_lquwl")
+vertical_alignment = 2
 
 [node name="OpenMaceDev" type="Label" parent="." unique_id=1258307420]
 layout_mode = 0
