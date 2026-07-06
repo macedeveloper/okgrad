@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://dwp7sbftod23u"]
+
+[ext_resource type="Script" uid="uid://u74apu64ba5d" path="res://main.gd" id="1_ig7tw"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7dm0k"]
+bg_color = Color(0.11764706, 0.11764706, 0.11764706, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ig7tw"]
+bg_color = Color(0.19607843, 0.19607843, 0.19607843, 1)
+shadow_color = Color(0, 0, 0, 0.11764706)
+shadow_size = 4
+
+[node name="Main" type="Control" unique_id=2088431597 node_paths=PackedStringArray("canvas")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ig7tw")
+canvas = NodePath("ColorRect")
+
+[node name="Bg" type="Panel" parent="." unique_id=1015129321]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_7dm0k")
+
+[node name="Navbar" type="PanelContainer" parent="." unique_id=894391278]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+offset_bottom = 64.0
+grow_horizontal = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_ig7tw")
+metadata/_edit_use_anchors_ = true
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=585971697]
+custom_minimum_size = Vector2(512, 512)
+layout_mode = 1
+offset_left = 72.0
+offset_top = 136.0
+offset_right = 584.0
+offset_bottom = 648.0
+size_flags_horizontal = 2
+size_flags_vertical = 3
+color = Color(0, 0, 0, 1)
+
+[connection signal="draw" from="ColorRect" to="." method="_on_canvas_draw"]
